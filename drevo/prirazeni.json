@@ -27,8 +27,8 @@
    "felt": 3
   },
   "dowel": {
-   "d": 8,
-   "L": 35,
+   "d": 6,
+   "L": 20,
    "x21": [
     90,
     160
@@ -40,7 +40,7 @@
     125,
     210
    ],
-   "x23_hole": 12
+   "x23_hole": 10
   },
   "W": 2370,
   "H": 2593,
@@ -381,7 +381,7 @@
    "za0": 849,
    "src": "B08",
    "ends": [
-    "stojí na K07 nad příčkou K03 (2 kolíky 8 × 35, X21)",
+    "stojí na K07 nad příčkou K03 (2 kolíky 6 × 20, X21)",
     "pod K14 (spoj A: 2 vruty shora skrz polici)"
    ],
    "grain": "léta svisle (podél výšky)",
@@ -417,7 +417,7 @@
    "za0": 1175.0,
    "src": "D02 + A01",
    "ends": [
-    "visí na vrutech do stěny; spodní konec v rovině spodku K10, K10 na 3 kolících 8 × 35 (X23)",
+    "visí na vrutech do stěny; spodní konec v rovině spodku K10, K10 na 3 kolících 6 × 20 (X23)",
     "pod K26 (úhelník vzadu)"
    ],
    "grain": "léta svisle (podél výšky)",
@@ -448,12 +448,12 @@
    "za0": 1175.0,
    "src": "D08-3",
    "ends": [
-    "na tupo k K09: 3 kolíky 8 × 35 (X23), slepit s K09 předem",
+    "na tupo k K09: 3 kolíky 6 × 20 (X23), slepit s K09 předem",
     "dosedá na 2 kolíky Ø 6 v boku dílu K02"
    ],
    "grain": "léta vodorovně (podél délky)",
    "hidden": false,
-   "note": "Na přední hraně je čtecí lampa (samostatná, kabel do prodlužky). Levým koncem na tupo na 3 kolících 8 × 35 do K09 (X23): K09 a K10 se slepí předem do L a usadí spolu, pravý konec K10 se spustí na kolíky v K02.",
+   "note": "Na přední hraně je čtecí lampa (samostatná, kabel do prodlužky). Levým koncem na tupo na 3 kolících 6 × 20 do K09 (X23): K09 a K10 se slepí předem do L a usadí spolu, pravý konec K10 se spustí na kolíky v K02.",
    "strip": 0,
    "off": 0,
    "srcinfo": {
@@ -2449,7 +2449,7 @@
    "b": "K07",
    "kind": "dowel",
    "what": "K08 stojí na K07",
-   "now": "2 kolíky 8 × 35 na tupo: díry v horní ploše K07 10 mm hluboké, ve spodním čele K08 26 mm, 90 mm od čela a od zadní hrany (vruty K07 → K03 pod ní jsou 60 a 190 mm od čela, nepotkají se). Kolíky vlepit do K07, K08 se na ně jen nasadí, nahoře ho drží vruty skrz K14.",
+   "now": "2 kolíky 6 × 20 na tupo: díry v horní ploše K07 10 mm hluboké, ve spodním čele K08 11 mm, 90 mm od čela a od zadní hrany (vruty K07 → K03 pod ní jsou 60 a 190 mm od čela, nepotkají se). Kolíky vlepit do K07, K08 se na ně jen nasadí, nahoře ho drží vruty skrz K14.",
    "x": 1075.4,
    "z": 848.7,
    "mx": 1075.4,
@@ -2487,7 +2487,7 @@
    "b": "K09",
    "kind": "dowel",
    "what": "K10 levý konec → bok K09 (pravá strana)",
-   "now": "3 kolíky 8 × 35 na tupo: díry v pravé ploše K09 12 mm hluboké, v levém čele K10 24 mm, 40, 125, 210 mm od čela, uprostřed tloušťky K10 (9,5 mm nad spodním koncem K09). K09 a K10 slepit předem do L a usadit spolu.",
+   "now": "3 kolíky 6 × 20 na tupo: díry v pravé ploše K09 10 mm hluboké, v levém čele K10 11 mm, 40, 125, 210 mm od čela, uprostřed tloušťky K10 (9,5 mm nad spodním koncem K09). K09 a K10 slepit předem do L a usadit spolu.",
    "x": 19.0,
    "z": 1184.1,
    "mx": 74.0,

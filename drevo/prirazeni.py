@@ -37,10 +37,12 @@ KOLIK['visible'] = KOLIK['d'] - KOLIK['slot_d']                  # kolik kolíku
 assert KOLIK['hole'] <= t - 7 and KOLIK['slot_d'] <= t - 10, 'díra nebo drážka by šla moc hluboko'
 assert KOLIK['slot_l'] - KOLIK['slot_w'] / 2 >= KOLIK['out'] - PINGAP / 2 + 1, 'drážka (plná šířka bez zaobleného konce) kratší než vyčnívající kolík'
 assert KOLIK['edge_l'] - KOLIK['edge_r'] > KOLIK['d'] + 6, 'díry z obou stran by se potkaly'
-# Kolíky 8 × 35 na tupo (2026-11-26, Přemek): X21 K08 stojí na kolících v K07, X23 K10 levým koncem na kolících v K09.
+# Kolíky na tupo (2026-11-26, Přemek; 2026-11-29 sjednoceno na Přemkovy Ø 6 × 20 jako spoj B): X21 K08 stojí na kolících v K07, X23 K10 levým koncem na kolících v K09.
 # hole_face = hloubka díry v ploše desky (z 19 zbyde 7–9), zbytek kolíku jde do čela druhého dílu.
-DOWEL = dict(d=8, L=35, x21=(90, 160), x21_hole=10, x21_screw=60, x23=(40, 125, 210), x23_hole=12)
-assert DOWEL['x21_hole'] <= t - 7 and DOWEL['x23_hole'] <= t - 7, 'díra pro kolík 8 by šla moc hluboko'
+DOWEL = dict(d=6, L=20, x21=(90, 160), x21_hole=10, x21_screw=60, x23=(40, 125, 210), x23_hole=10)
+assert DOWEL['x21_hole'] <= t - 7 and DOWEL['x23_hole'] <= t - 7, 'díra pro kolík na tupo by šla moc hluboko'
+assert DOWEL['L'] - DOWEL['x21_hole'] + 1 >= 8 and DOWEL['L'] - DOWEL['x23_hole'] + 1 >= 8, 'kolík na tupo moc krátký do čela'
+_DW = f"{DOWEL['d']} × {DOWEL['L']}"
 assert min(DOWEL['x21']) - DOWEL['x21_screw'] >= 30, 'kolíky X21 moc blízko vrutů K07 → K03'
 
 def exists(c, r):                       # přihrádka sloupec c, řada r (odspodu)
@@ -194,9 +196,9 @@ for p in P:
 # rozhodnuté spoje (2026-11-26): přepíše texty konců, které obecné pravidlo neumí
 _k24 = next(q['id'] for q in P if q['name'].startswith('Dno mostu'))
 END_OVR = {
-    ('K08', 0): 'stojí na K07 nad příčkou K03 (2 kolíky 8 × 35, X21)',
-    ('K09', 0): 'visí na vrutech do stěny; spodní konec v rovině spodku K10, K10 na 3 kolících 8 × 35 (X23)',
-    ('K10', 0): 'na tupo k K09: 3 kolíky 8 × 35 (X23), slepit s K09 předem',
+    ('K08', 0): f'stojí na K07 nad příčkou K03 (2 kolíky {_DW}, X21)',
+    ('K09', 0): f'visí na vrutech do stěny; spodní konec v rovině spodku K10, K10 na 3 kolících {_DW} (X23)',
+    ('K10', 0): f'na tupo k K09: 3 kolíky {_DW} (X23), slepit s K09 předem',
     (_k24, 0): 'leží na 2 úhelnících zespodu na K04, vzadu větší, vpředu menší (X49)',
     (_k24, 1): '2 úhelníky shora do K20, vzadu větší, vpředu menší (X51)',
     ('K20', 0): f'visí na vrutech do stěny; spodní konec v rovině spodku {_k24}, 2 úhelníky shora (X51)',
@@ -206,7 +208,7 @@ for p in P:
     for sd in (0, 1):
         if (p['id'], sd) in END_OVR: p['ends'][sd] = END_OVR[(p['id'], sd)]
     if p['id'] == _k24: p['note'] = f'Nese most nad dveřmi. Na každém konci 2 úhelníky, větší vzadu u zdi a menší vpředu (ať je míň vidět): zespodu na K04 (X49) a shora do K20 (X51). K25 na něm stojí přichycená úhelníkem (X52). Do zadní stěny se nekotví (X50 zrušen). Úhelníky natřít bíle.'
-    if p['id'] == 'K10': p['note'] = 'Na přední hraně je čtecí lampa (samostatná, kabel do prodlužky). Levým koncem na tupo na 3 kolících 8 × 35 do K09 (X23): K09 a K10 se slepí předem do L a usadí spolu, pravý konec K10 se spustí na kolíky v K02.'
+    if p['id'] == 'K10': p['note'] = f'Na přední hraně je čtecí lampa (samostatná, kabel do prodlužky). Levým koncem na tupo na 3 kolících {_DW} do K09 (X23): K09 a K10 se slepí předem do L a usadí spolu, pravý konec K10 se spustí na kolíky v K02.'
     if p['id'] == 'K20': p['note'] = f'Přišroubovat přímo do pravé stěny (sádrokarton: kovové hmoždinky do SDK, ideálně do profilu), bez úhelníku. Horní deska do něj dosedá z boku na kolíky, dno mostu {_k24} se k němu přichytí úhelníkem shora (X51).'
 
 # Čelní lišta S5 na magnetech (2026-11-24): Přemkovy feritové magnety Ø 15 × 4,5 (změřeno).

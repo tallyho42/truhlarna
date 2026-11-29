@@ -70,9 +70,9 @@ Hloubka 250 mm, tl. 19 mm, prořez 4 mm, u stěny vůle 5 mm. Délka dílu je v�
 | K05 | Police | 316 × 250 | D08-2 | dosedá na 2 kolíky Ø 6 v boku dílu K02 / dosedá na 2 kolíky Ø 6 v boku dílu K03 |
 | K06 | Police | 316 × 250 | A07 | dosedá na 2 kolíky Ø 6 v boku dílu K03 / dosedá na 2 kolíky Ø 6 v boku dílu K04 |
 | K07 | Police | 652 × 250 | B02 | dosedá na 2 kolíky Ø 6 v boku dílu K02 / dosedá na 2 kolíky Ø 6 v boku dílu K04 |
-| K08 | Svislá příčka | 671 × 250 | B08 | stojí na K07 nad příčkou K03 (2 kolíky 8 × 35, X21) / pod K14 (spoj A: 2 vruty shora skrz polici) |
-| K09 | Levý bok (u obkladu) | 1379 × 250 | D02 + A01 | visí na vrutech do stěny; spodní konec v rovině spodku K10, K10 na 3 kolících 8 × 35 (X23) / pod K26 (úhelník vzadu) |
-| K10 | Police nad křeslem | 710 × 250 | D08-3 | na tupo k K09: 3 kolíky 8 × 35 (X23), slepit s K09 předem / dosedá na 2 kolíky Ø 6 v boku dílu K02 |
+| K08 | Svislá příčka | 671 × 250 | B08 | stojí na K07 nad příčkou K03 (2 kolíky 6 × 20, X21) / pod K14 (spoj A: 2 vruty shora skrz polici) |
+| K09 | Levý bok (u obkladu) | 1379 × 250 | D02 + A01 | visí na vrutech do stěny; spodní konec v rovině spodku K10, K10 na 3 kolících 6 × 20 (X23) / pod K26 (úhelník vzadu) |
+| K10 | Police nad křeslem | 710 × 250 | D08-3 | na tupo k K09: 3 kolíky 6 × 20 (X23), slepit s K09 předem / dosedá na 2 kolíky Ø 6 v boku dílu K02 |
 | K11 | Police | 316 × 250 | A04 | dosedá na 2 kolíky Ø 6 v boku dílu K02 / dosedá na 2 kolíky Ø 6 v boku dílu K08 |
 | K12 | Police | 316 × 250 | A05 | dosedá na 2 kolíky Ø 6 v boku dílu K08 / dosedá na 2 kolíky Ø 6 v boku dílu K04 |
 | K13 | Police | 710 × 250 | D01 | dosedá na 2 kolíky Ø 6 v boku dílu K09 / dosedá na 2 kolíky Ø 6 v boku dílu K02 |
