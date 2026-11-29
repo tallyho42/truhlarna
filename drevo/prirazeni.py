@@ -198,7 +198,7 @@ _k24 = next(q['id'] for q in P if q['name'].startswith('Dno mostu'))
 END_OVR = {
     ('K08', 0): f'stojí na K07 nad příčkou K03 (2 kolíky {_DW}, X21)',
     ('K09', 0): f'visí na vrutech do stěny; spodní konec v rovině spodku K10, K10 na 3 kolících {_DW} (X23)',
-    ('K10', 0): f'na tupo k K09: 3 kolíky {_DW} (X23), slepit s K09 předem',
+    ('K10', 0): f'na tupo ke K09: 3 kolíky {_DW} (X23), slepit s K09 předem',
     (_k24, 0): 'leží na 2 úhelnících zespodu na K04, vzadu větší, vpředu menší (X49)',
     (_k24, 1): '2 úhelníky shora do K20, vzadu větší, vpředu menší (X51)',
     ('K20', 0): f'visí na vrutech do stěny; spodní konec v rovině spodku {_k24}, 2 úhelníky shora (X51)',
@@ -259,7 +259,7 @@ for p in P:
         fx = p['x0'] if side == 0 else p['x1']
         what = f"{p['id']} {'levý' if side == 0 else 'pravý'} konec → bok {v['id']} ({'pravá' if side == 0 else 'levá'} strana)"
         now = (f"nevyřešeno: {v['id']} končí v rovině spodku police, kolík do boku tam nejde (jiné kolíky, nebo úhelník shora)" if flush else
-               f"2 dřevěné kolíky Ø 6 v boku {v['id']} ({'pravá' if side == 0 else 'levá'} strana, {KOLIK['edge_r'] if side == 0 else KOLIK['edge_l']} mm od čela a od zadní hrany), v {p['id']} zespodu 2 drážky {KOLIK['slot_w'] if side == 0 else KOLIK['slot_w2']} × {KOLIK['slot_l']} × {KOLIK['slot_d']}")
+               f"2 dřevěné kolíky Ø 6 v boku {v['id']} ({'pravá' if side == 0 else 'levá'} strana, {KOLIK['edge_r'] if side == 0 else KOLIK['edge_l']} mm od čela a od zadní hrany), v {p['id']} zespodu 2 drážky délka {KOLIK['slot_l']}, šířka {KOLIK['slot_w'] if side == 0 else KOLIK['slot_w2']}, hloubka {KOLIK['slot_d']}")
         mz = zb(k) - 28 if k == R else zb(k) + t + 28
         _J(p['id'], v['id'], 'open' if flush else 'pins', what, now, fx, zb(k) + t / 2, fx + (OFF if side == 0 else -OFF), mz)
         JOINTS[-1]['side'] = side
