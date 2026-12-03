@@ -96,6 +96,12 @@ Přemek se rozhodl knihovnu udělat úplně bez LED. Dřívější výběr (TopL
 
 ## Stav stavby (Fáze 3)
 
+- **2026-12-03: knihovna je postavená a hotová**, plná knih (busta, potos, rostlinka v pravé části). Výsledek super, chyby nejsou moc vidět.
+- **Poučení od Přemka (pro příští projekt):**
+  - Hodně spojů nakonec udělal vruty místo plánovaného řešení.
+  - Hodně vodorovných desek nelícovalo se sousedními a musel je převrtávat (díry spočítané z výkresu nesedí na milimetr).
+  - Drážky frézou příště ne: lepší **kolíky do děr v obou dílech**.
+  - Osvědčilo se: vyvrtat díru ve svislém dílu, vložit **značkovací hrot** a přiložením poličky si udělat značku na protikus. Tím většinou opravoval, co nesedělo. Příště rovnou takhle (značit podle skutečných dílů, ne měřit z výkresu).
 - **2026-11-24: všechny díly nařezané**, K26 a K09 slepené (schnou). Pak broušení a nátěr, zabere několik dní.
 - **ID desek z půdy (D03, A09, C04…) se dál nikde nezobrazují**, jen díly K* a S* a spoje X*. V `prirazeni.py` je `CUT_DONE = True`, přiřazení k deskám zůstává jen v datech a v `drevo/prirazeni.md` jako archiv řezání.
 - **Spoje** jsou očíslované X01–X59 (`JOINTS` v `prirazeni.py`, generované z geometrie): X01–X10 sokl, pak odspodu nahoru a zleva doprava. Všechny spoje jsou rozhodnuté (2026-11-26), X50 zrušen. Nečíslované: lepené spoje v K09/K26 a úhelníky vzadu do zadní stěny.
